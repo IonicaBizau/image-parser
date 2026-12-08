@@ -10,7 +10,7 @@
 
 > An image parser that works.
 
-This library uses [`lwip`](https://github.com/EyalAr/lwip) to parse the images falling back to GraphicsMagick. :art:
+This library uses [`jimp`](https://github.com/jimp-dev/jimp) (pure JavaScript, no native compilation) to parse the images, falling back to GraphicsMagick. :art:
 
 ## :cloud: Installation
 
@@ -42,7 +42,7 @@ Creates a new instance of `ImageParser`.
 
 #### Params
 - **String|Buffer** `source`: The image path/url or the a `Buffer` object.
-- **Object** `options`: The options object to pass to the `lwipify`.
+- **Object** `options`: An optional object, passed to the parsed images created by `resize` and `crop`.
 
 #### Return
 - **ImageParser** The `ImageParser` instance.

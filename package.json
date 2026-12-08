@@ -11,6 +11,9 @@
   "license": "MIT",
   "version": "1.2.10",
   "main": "lib/index.js",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -27,12 +30,12 @@
     "cb-buffer": "^2.0.0",
     "err": "^1.1.1",
     "gm-tools": "^1.0.0",
-    "lwipify": "^2.0.0",
+    "jimp": "^1.6.1",
     "noop6": "^1.0.4",
     "pixel-class": "^1.0.0"
   },
   "blah": {
-    "description": "This library uses [`lwip`](https://github.com/EyalAr/lwip) to parse the images falling back to GraphicsMagick. :art:",
+    "description": "This library uses [`jimp`](https://github.com/jimp-dev/jimp) (pure JavaScript, no native compilation) to parse the images, falling back to GraphicsMagick. :art:",
     "h_img": "http://i.imgur.com/DiPWcCW.png"
   },
   "directories": {
