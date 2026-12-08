@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `ImageParser(source, options)`
+### `ImageParser(source, options)` <sup><small><kbd>function</kbd></small></sup>
+
 Creates a new instance of `ImageParser`.
 
 #### Params
@@ -12,25 +13,29 @@ Creates a new instance of `ImageParser`.
 #### Return
 - **ImageParser** The `ImageParser` instance.
 
-### `parse(cb)`
+### `parse(cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Prepare the in-memory data (image pixels, buffers, size etc).
 
 #### Params
 - **Function** `cb`: The callback function.
 
-### `width()`
+### `width()` <sup><small><kbd>function</kbd></small></sup>
+
 Returns the image width.
 
 #### Return
 - **Number** The image width.
 
-### `height()`
+### `height()` <sup><small><kbd>function</kbd></small></sup>
+
 Returns the image height.
 
 #### Return
 - **Number** The image height.
 
-### `getPixel(x, y)`
+### `getPixel(x, y)` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the pixel at given coordinates.
 
 #### Params
@@ -40,13 +45,15 @@ Gets the pixel at given coordinates.
 #### Return
 - **Pixel** The [`Pixel`](https://github.com/IonicaBizau/pixel-class) instance containing the pixel data.
 
-### `pixels()`
+### `pixels()` <sup><small><kbd>function</kbd></small></sup>
+
 Gets the image pixels.
 
 #### Return
 - **Array** An array of [`Pixel`](https://github.com/IonicaBizau/pixel-class) objects containing the pixel information.
 
-### `resize(width, height, cb)`
+### `resize(width, height, cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Resizes the image.
 
 #### Params
@@ -54,7 +61,8 @@ Resizes the image.
 - **Number** `height`: The new image height.
 - **Function** `cb`: The callback function.
 
-### `crop(width, height, x, y, cb)`
+### `crop(width, height, x, y, cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Crops the image.
 
 #### Params
@@ -64,7 +72,8 @@ Crops the image.
 - **Number** `y`: The Y coordinate.
 - **Function** `cb`: The callback function.
 
-### `save(filePath, cb)`
+### `save(filePath, cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Saves the image to disk.
 
 #### Params
